@@ -1,0 +1,88 @@
+---
+const specialties = [
+  {
+    title: "Estrategia y comunicación",
+    description: "Narrativas claras que conectan con la audiencia correcta y mueven acción.",
+  },
+  {
+    title: "Diseño visual y branding",
+    description: "Identidades vivas, sistemas modulares y experiencias visuales consistentes.",
+  },
+  {
+    title: "Desarrollo y tecnología",
+    description: "Productos digitales performantes, escalables y centrados en data.",
+  },
+];
+---
+
+<section
+  id="about"
+  data-reveal
+  data-reveal-variant="drift-right"
+  class="section-wash section-wash--amber reveal-on-scroll relative isolate overflow-hidden px-6 md:px-10 py-24 text-white"
+>
+  <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_1fr] gap-14 items-center">
+    <figure
+      data-reveal
+      data-reveal-variant="tilt-up"
+      class="reveal-on-scroll relative"
+    >
+      <div class="about-photo-stage relative aspect-[4/3] overflow-hidden rounded-2xl">
+        <img
+          src="/images/nosotros1.jpeg"
+          alt="Addy y Felipe trabajando en sus laptops"
+          class="about-photo about-photo--first"
+          loading="lazy"
+          width="753"
+          height="502"
+        />
+        <img
+          src="/images/nosotros2.jpg"
+          alt="El equipo de Punto Estridente trabajando en sus laptops"
+          class="about-photo about-photo--second"
+          loading="lazy"
+          width="1376"
+          height="768"
+        />
+        <div class="about-photo-dimmer" aria-hidden="true"></div>
+      </div>
+    </figure>
+
+    <div
+      data-reveal
+      data-reveal-variant="lift-left"
+      class="reveal-on-scroll space-y-6 text-left"
+    >
+      <p class="text-sm uppercase tracking-[0.4em] text-[#cb1342]">Quiénes somos</p>
+      <h2 class="text-3xl md:text-4xl font-title leading-tight">Ideas que resuenan y se ejecutan</h2>
+      <p class="text-white/80">
+        Somos una consultoría creativa donde estrategia, diseño y tecnología trabajan en conjunto.
+        Convertimos ideas e insights en experiencias tangibles, con atención cercana en cada etapa.
+      </p>
+
+      <div class="grid gap-4">
+        {specialties.map((item) => (
+          <article
+            data-reveal
+            data-reveal-variant="zoom-in"
+            class="reveal-on-scroll border-b border-white/10 py-4 last:border-0"
+          >
+            <p class="font-semibold text-white">{item.title}</p>
+            <p class="text-sm text-white/70">{item.description}</p>
+          </article>
+        ))}
+      </div>
+
+      <div
+        data-reveal
+        data-reveal-variant="pulse"
+        class="reveal-on-scroll border-l-2 border-[#cb1342] pl-5"
+      >
+        <p class="text-lg">
+          Creemos en las ideas que hacen ruido, en las marcas con identidad y en las soluciones que
+          funcionan. Si no genera impacto medible, no va al aire.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

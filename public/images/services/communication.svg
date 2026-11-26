@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="40" x2="1068" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#082A65"/>
+      <stop offset="1" stop-color="#070A18"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="319" y1="115" x2="846" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5E9D1"/>
+      <stop offset="1" stop-color="#D8C6A7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(424 259 -302 494 738 362)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1975FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#1975FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v750H0z"/>
+  <circle cx="1007" cy="135" r="76" stroke="#74B7FF" stroke-opacity=".52"/>
+  <circle cx="1007" cy="135" r="50" stroke="#74B7FF" stroke-opacity=".3"/>
+  <path d="M261 112h540a24 24 0 0 1 24 24v482a24 24 0 0 1-24 24H261a24 24 0 0 1-24-24V136a24 24 0 0 1 24-24Z" fill="url(#paper)" transform="rotate(-4 261 112)"/>
+  <path d="M322 200h210" stroke="#D14A27" stroke-width="5"/>
+  <text x="322" y="251" fill="#26304B" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">COMUNICACIÓN VISUAL</text>
+  <text x="316" y="356" fill="#102453" font-family="Georgia,serif" font-size="67">Ideas que</text>
+  <text x="316" y="432" fill="#102453" font-family="Georgia,serif" font-size="67">se sienten.</text>
+  <text x="322" y="484" fill="#495269" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">DISEÑO EDITORIAL · CAMPAÑA · CONTENIDO</text>
+  <path d="m783 437 74-205 39 186-113 19Z" fill="#F1582C"/>
+  <circle cx="882" cy="205" r="35" fill="#F5BD38"/>
+  <path d="m810 488 128-89 16 111-144-22Z" fill="#1467E8"/>
+  <path stroke="#102453" stroke-opacity=".4" d="M322 535h260M322 552h188"/>
+  <path d="M77 626h100" stroke="#F5BD38" stroke-width="3"/>
+  <text x="77" y="667" fill="#DCE8FF" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">FORMA CON INTENCIÓN</text>
+</svg>

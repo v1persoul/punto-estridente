@@ -1,0 +1,99 @@
+---
+const services = [
+  {
+    title: "Estrategia & Branding",
+    description:
+      "Tu marca no solo necesita un logo: requiere un lenguaje propio, un tono que resuene y una identidad que se quede en la mente. Naming, identidad visual, storytelling y semiótica aplicada para que tu marca deje huella.",
+    tagline: "Creamos marcas que conectan y permanecen.",
+    image: "/images/services/branding.svg",
+    imageAlt: "Ilustración de identidad de marca y diseño de botella",
+  },
+  {
+    title: "Diseño & Comunicación Visual",
+    description:
+      "El diseño no es decoración: es estrategia visual. Creamos piezas gráficas, editoriales, motion graphics y contenido para redes que transmiten intención, estética y propósito, logrando que cada mensaje sea imposible de ignorar.",
+    tagline: "Diseño con intención, estética y propósito.",
+    image: "/images/services/communication.svg",
+    imageAlt: "Composición editorial para una campaña de comunicación visual",
+  },
+  {
+    title: "Desarrollo Web & Tecnología",
+    description:
+      "Una marca sin presencia digital es invisible. Creamos sitios web, e-commerce y sistemas internos que son rápidos, confiables y escalables. Tecnología que no solo funciona: impulsa tu negocio hacia adelante.",
+    tagline: "Tecnología que impulsa tu marca hacia adelante.",
+    image: "/images/services/web-technology.svg",
+    imageAlt: "Interfaz de un sitio web y elementos de desarrollo digital",
+  },
+  {
+    title: "Marketing & Redes Sociales",
+    description:
+      "Publicar sin estrategia es hablar al vacío. Creamos campañas, copywriting y embudos simples que convierten seguidores en clientes, con contenido que vende, comunica e inspira.",
+    tagline: "Contenido que vende, comunica e inspira.",
+    image: "/images/services/marketing.svg",
+    imageAlt: "Diseño de contenido para redes sociales y marketing digital",
+  },
+  {
+    title: "Publicidad & Comunicación Institucional",
+    description:
+      "Las ideas necesitan amplificarse. Creamos campañas creativas, spots, guiones y piezas institucionales que llegan a las audiencias correctas y generan impacto, desde gobiernos hasta ONGs.",
+    tagline: "Ideas que se amplifican.",
+    image: "/images/services/institutional.svg",
+    imageAlt: "Composición gráfica de campaña publicitaria y comunicación institucional",
+    span: "md:col-span-2",
+  },
+];
+---
+<section
+  id="servicios"
+  data-reveal
+  data-reveal-variant="lift-right"
+  class="section-wash section-wash--electric reveal-on-scroll relative isolate overflow-hidden py-24 px-6 md:px-12 text-white"
+>
+  <div class="relative z-10 max-w-6xl mx-auto">
+    <div
+      data-reveal
+      data-reveal-variant="glow"
+      class="reveal-on-scroll text-center mb-16"
+    >
+      <p class="text-sm uppercase tracking-[0.4em] text-[#76b5ff]">Experiencias integrales</p>
+      <h2 class="mt-4 text-4xl md:text-5xl font-title uppercase tracking-wide">
+        Servicios que transforman tu marca
+      </h2>
+      <p class="mt-4 text-base text-white/80 mx-auto max-w-2xl">
+        Combinamos estrategia creativa, diseño y tecnología para construir marcas inolvidables.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12">
+      {services.map((service, index) => {
+        const variant = index % 2 === 0 ? "drift-right" : "drift-left";
+        return (
+          <article
+            data-reveal
+            data-reveal-variant={variant}
+            class={`reveal-on-scroll ${service.span ?? ""} group`}
+          >
+            <figure class="service-image relative overflow-hidden rounded-xl">
+              <img
+                src={service.image}
+                alt={service.imageAlt}
+                loading="lazy"
+                class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-[1.02]"
+              />
+            </figure>
+
+            <div class="mt-5 space-y-3">
+              <h3 class="font-title text-xl sm:text-2xl">{service.title}</h3>
+              <p class="text-sm leading-relaxed text-white/80">
+                {service.description}
+              </p>
+              <p class="text-xs text-white/60">
+                {service.tagline}
+              </p>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </div>
+</section>

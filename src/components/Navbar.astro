@@ -1,0 +1,153 @@
+<nav
+  data-reveal
+  data-reveal-variant="zoom-in"
+  data-nav
+  class="reveal-on-scroll fixed top-5 left-1/2 z-50 w-[calc(100%-2.5rem)] max-w-5xl -translate-x-1/2 rounded-[38px] border border-white/15 bg-black/55 px-4 py-2 shadow-[0_18px_70px_rgba(0,0,0,0.6)] backdrop-blur-2xl"
+>
+  <div class="flex items-center gap-3">
+    <a
+      href="#hero"
+      class="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.35em] text-white/80 transition hover:border-white/30 hover:bg-white/10"
+    >
+      <span
+        class="h-2 w-2 rounded-full bg-gradient-to-br from-[#f24f7b] to-[#cb1342] shadow-[0_0_18px_rgba(203,19,66,0.8)]"
+      ></span>
+      Punto Estridente
+    </a>
+
+    <div
+      class="hidden flex-1 items-center justify-center gap-1 text-[0.68rem] font-semibold tracking-[0.2em] md:flex"
+      data-nav-inline
+    >
+      <a href="#hero" class="nav-link">Inicio</a>
+      <a href="#about" class="nav-link">Nosotros</a>
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#proceso" class="nav-link">Proceso</a>
+      <a href="#proyectos" class="nav-link">Proyectos</a>
+      <a href="#equipo" class="nav-link">Equipo</a>
+      <a href="#cta" class="nav-link">Contacto</a>
+    </div>
+
+    <button
+      type="button"
+      class="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-white/20 bg-white/10 text-white transition md:hidden"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      data-nav-toggle
+    >
+      <span class="flex h-5 w-6 flex-col justify-between">
+        <span class="block h-0.5 w-full rounded bg-white"></span>
+        <span class="block h-0.5 w-4 self-end rounded bg-white"></span>
+        <span class="block h-0.5 w-full rounded bg-white"></span>
+      </span>
+    </button>
+  </div>
+
+  <div
+    class="mt-4 hidden flex-col gap-1 rounded-[28px] border border-white/15 bg-white/5 p-4 text-sm font-medium shadow-[0_20px_50px_rgba(0,0,0,0.55)] md:hidden"
+    data-nav-menu
+  >
+    <p class="mb-3 text-[0.65rem] uppercase tracking-[0.4em] text-white/60">Navegación</p>
+    <a href="#hero" class="nav-link">Inicio</a>
+    <a href="#about" class="nav-link">Nosotros</a>
+    <a href="#servicios" class="nav-link">Servicios</a>
+    <a href="#proceso" class="nav-link">Proceso</a>
+    <a href="#proyectos" class="nav-link">Proyectos</a>
+    <a href="#equipo" class="nav-link">Equipo</a>
+    <a href="#cta" class="nav-link">Contacto</a>
+  </div>
+</nav>
+
+<div data-nav-overlay class="fixed inset-0 z-40 hidden bg-black/65 backdrop-blur-sm"></div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const nav = document.querySelector("[data-nav]");
+    if (!nav) return;
+
+    const navLinks = Array.from(nav.querySelectorAll(".nav-link"));
+    const menu = nav.querySelector("[data-nav-menu]");
+    const inlineMenu = nav.querySelector("[data-nav-inline]");
+    const toggle = nav.querySelector("[data-nav-toggle]");
+    const overlay = document.querySelector("[data-nav-overlay]");
+    const mq = window.matchMedia("(min-width: 768px)");
+
+    const sections = navLinks
+      .map((link) => document.querySelector(link.getAttribute("href") ?? ""))
+      .filter((section) => section instanceof HTMLElement);
+
+    const syncMenu = () => {
+      if (!menu || !inlineMenu) return;
+      if (mq.matches) {
+        menu.classList.add("hidden");
+        inlineMenu.classList.remove("hidden");
+        overlay?.classList.add("hidden");
+        toggle?.setAttribute("aria-expanded", "false");
+        nav.removeAttribute("data-menu-open");
+      } else {
+        inlineMenu.classList.add("hidden");
+        const isOpen = nav.getAttribute("data-menu-open") === "true";
+        menu.classList.toggle("hidden", !isOpen);
+        overlay?.classList.toggle("hidden", !isOpen);
+        toggle?.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      }
+    };
+
+    toggle?.addEventListener("click", () => {
+      const open = nav.getAttribute("data-menu-open") === "true";
+      nav.setAttribute("data-menu-open", open ? "false" : "true");
+      syncMenu();
+    });
+
+    overlay?.addEventListener("click", () => {
+      if (!mq.matches) {
+        nav.setAttribute("data-menu-open", "false");
+        syncMenu();
+      }
+    });
+
+    const handleBreakpoint = () => {
+      if (mq.matches) {
+        nav.setAttribute("data-menu-open", "false");
+      }
+      syncMenu();
+    };
+
+    if (mq.addEventListener) {
+      mq.addEventListener("change", handleBreakpoint);
+    } else if (mq.addListener) {
+      mq.addListener(handleBreakpoint);
+    }
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!mq.matches) {
+          nav.setAttribute("data-menu-open", "false");
+          syncMenu();
+        }
+      });
+    });
+
+    const updateActiveSection = () => {
+      const scrollAnchor = window.scrollY + window.innerHeight * 0.35;
+      let currentId = sections[0] ? sections[0].id : "";
+
+      sections.forEach((section) => {
+        if (section.offsetTop <= scrollAnchor) {
+          currentId = section.id;
+        }
+      });
+
+      if (!currentId) return;
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${currentId}`);
+      });
+    };
+
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+
+    syncMenu();
+    updateActiveSection();
+  });
+</script>

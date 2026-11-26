@@ -1,0 +1,106 @@
+---
+const steps = [
+  {
+    title: "Conectamos",
+    subtitle: "Brief & workshops",
+    description: "Hablamos de objetivos, analizamos contexto y definimos indicadores claros.",
+    deliverable: "Mapa de objetivos",
+  },
+  {
+    title: "Conceptualizamos",
+    subtitle: "Dirección creativa",
+    description: "Diseñamos la estrategia, tono y narrativa que guiará cada pieza.",
+    deliverable: "Guía creativa",
+  },
+  {
+    title: "Diseñamos / Desarrollamos",
+    subtitle: "Producción visual & tech",
+    description: "Construimos sistemas visuales, prototipos y experiencias digitales funcionales.",
+    deliverable: "Assets finales",
+  },
+  {
+    title: "Acompañamos",
+    subtitle: "Optimización continua",
+    description: "Medimos resultados, iteramos y escalamos nuevas oportunidades.",
+    deliverable: "Roadmap de crecimiento",
+  },
+];
+---
+
+<section
+  id="proceso"
+  data-reveal
+  data-reveal-variant="drift-left"
+  class="section-wash section-wash--yellow reveal-on-scroll relative isolate overflow-hidden px-6 md:px-10 py-24"
+>
+  <div class="max-w-6xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-12 text-white">
+    <div
+      data-reveal
+      data-reveal-variant="fade-up"
+      class="reveal-on-scroll space-y-6"
+    >
+      <p class="text-sm uppercase tracking-[0.4em] text-[#cb1342]">Nuestro método</p>
+      <h2 class="text-3xl md:text-4xl font-title leading-tight">
+        Proceso de trabajo enfocado en resultados visibles
+      </h2>
+      <p class="text-white/80">
+        Acompañamos cada proyecto con fases claras, responsables definidos y entregables
+        accionables. Esto asegura decisiones ágiles y coherencia creativa en cada punto
+        de contacto.
+      </p>
+
+      <div class="grid grid-cols-2 gap-6 border-y border-white/15 py-5 text-left">
+        <div
+          data-reveal
+          data-reveal-variant="zoom-in"
+          class="reveal-on-scroll"
+        >
+          <p class="text-4xl font-title">+120</p>
+          <p class="text-xs uppercase tracking-[0.35em] text-white/70">workshops facilitados</p>
+        </div>
+        <div
+          data-reveal
+          data-reveal-variant="zoom-in"
+          class="reveal-on-scroll"
+        >
+          <p class="text-4xl font-title">4</p>
+          <p class="text-xs uppercase tracking-[0.35em] text-white/70">fases medibles</p>
+        </div>
+      </div>
+
+      <div
+        data-reveal
+        data-reveal-variant="pulse"
+        class="reveal-on-scroll border-l-2 border-[#cb1342] pl-5"
+      >
+        <p class="text-sm uppercase tracking-[0.3em] text-white/70">Tiempo estimado</p>
+        <p class="mt-2 text-2xl font-title">6 - 10 semanas</p>
+        <p class="mt-2 text-white/70">Dependiendo del alcance y los entregables digitales.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="space-y-6">
+        {steps.map((step, index) => {
+          const variant = index % 2 === 0 ? "lift-left" : "lift-right";
+          return (
+            <article
+              data-reveal
+              data-reveal-variant={variant}
+              class="reveal-on-scroll border-b border-white/15 pb-6 last:border-0"
+            >
+              <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-[#f55b84]">
+                  {(index + 1).toString().padStart(2, "0")} · {step.subtitle}
+                </p>
+                <h3 class="mt-2 text-2xl font-title">{step.title}</h3>
+                <p class="mt-2 text-white/80">{step.description}</p>
+                <p class="mt-3 text-sm text-white/60">{step.deliverable}</p>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </div>
+</section>

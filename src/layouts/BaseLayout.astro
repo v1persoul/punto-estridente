@@ -1,0 +1,24 @@
+---
+import "../styles/global.css";
+const { title = "Punto Estridente" } = Astro.props;
+---
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Archivo:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <slot />
+    <a
+      href="https://wa.me/522281334339?text=Hola%2C%20quiero%20agendar%20una%20llamada."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-cta"
+      aria-label="Agenda una llamada por WhatsApp"
+    >
+      <span>Agenda ahora</span>
+    </a>
+  </body>
+</html>

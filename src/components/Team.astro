@@ -1,0 +1,74 @@
+---
+const members = [
+  {
+    name: "Addy",
+    role: "Estrategia & Dirección Creativa",
+    focus: "Branding, storytelling, comunicación social, marketing y semiótica aplicada.",
+    image: "/images/addy.jpeg",
+    accent: "#ff4f79",
+  },
+  {
+    name: "Felipe",
+    role: "Desarrollo & Tecnología",
+    focus: "Web, sistemas, automatización, SEO técnico y soporte digital.",
+    image: "/images/felipe.png",
+    accent: "#57a6ff",
+  },
+];
+---
+
+<section
+  id="equipo"
+  data-reveal
+  data-reveal-variant="zoom-in"
+  class="section-wash section-wash--team reveal-on-scroll relative isolate overflow-hidden px-6 md:px-10 py-24 text-white"
+>
+  <div
+    data-reveal
+    data-reveal-variant="fade-up"
+    class="reveal-on-scroll max-w-6xl mx-auto text-center space-y-6"
+  >
+    <p class="text-sm uppercase tracking-[0.4em] text-[#8fc8ff]">Equipo núcleo</p>
+    <h2 class="text-3xl md:text-4xl font-title">Dos perfiles, un mismo pulso creativo</h2>
+    <p class="mx-auto max-w-3xl text-white/75">
+      Somos un equipo compacto que combina dirección creativa y tecnología. Nos involucramos de
+      principio a fin y sumamos especialistas cuando cada proyecto lo necesita.
+    </p>
+  </div>
+
+  <div class="mx-auto mt-12 grid max-w-4xl gap-7 sm:grid-cols-2">
+    {members.map((member) => (
+      <article
+        data-reveal
+        data-reveal-variant="tilt-up"
+        class="team-profile reveal-on-scroll group flex flex-col gap-4 text-left"
+        style={`--team-accent: ${member.accent}`}
+      >
+        <figure class="team-photo relative overflow-hidden rounded-[24px]">
+          <img
+            src={member.image}
+            alt={`Retrato de ${member.name}`}
+            loading="lazy"
+            width="600"
+            height="750"
+            class="aspect-[4/5] w-full object-cover"
+          />
+          <figcaption class="team-photo__name font-title text-3xl">{member.name}</figcaption>
+        </figure>
+
+        <div class="space-y-2">
+          <p class="team-profile__role text-sm font-semibold">{member.role}</p>
+          <p class="text-sm leading-relaxed text-white/70">{member.focus}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <div
+    data-reveal
+    data-reveal-variant="pulse"
+    class="reveal-on-scroll mt-12 border-t border-white/15 pt-5 text-center text-white/70"
+  >
+    <p class="text-sm">Sumamos especialistas en research, audiovisual, motion y data según cada reto.</p>
+  </div>
+</section>

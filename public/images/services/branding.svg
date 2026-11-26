@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="70" x2="1050" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#321015"/>
+      <stop offset="1" stop-color="#09090D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="615" y1="160" x2="872" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9A763" stop-opacity=".85"/>
+      <stop offset=".48" stop-color="#7A291F"/>
+      <stop offset="1" stop-color="#211016"/>
+    </linearGradient>
+    <linearGradient id="label" x1="635" y1="370" x2="866" y2="534" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5D9A5"/>
+      <stop offset="1" stop-color="#D7965F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(402 292 -320 441 762 389)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F05A29" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#F05A29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v750H0z"/>
+  <path stroke="#F5D9A5" stroke-opacity=".3" d="M90 105h176M90 116h88"/>
+  <text x="90" y="188" fill="#F5D9A5" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">ESTRATEGIA + IDENTIDAD</text>
+  <text x="90" y="270" fill="#FFF8EC" font-family="Georgia,serif" font-size="58">Una marca</text>
+  <text x="90" y="336" fill="#FFF8EC" font-family="Georgia,serif" font-size="58">con carácter.</text>
+  <text x="92" y="397" fill="#D9C3B3" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">NOMBRE · VOZ · SISTEMA VISUAL</text>
+  <path stroke="#F05A29" stroke-width="2" d="M92 456h220"/>
+  <circle cx="92" cy="500" r="5" fill="#F05A29"/>
+  <text x="112" y="507" fill="#E8DAD0" font-family="Arial,sans-serif" font-size="18">Identidad que se reconoce</text>
+  <circle cx="92" cy="544" r="5" fill="#F05A29"/>
+  <text x="112" y="551" fill="#E8DAD0" font-family="Arial,sans-serif" font-size="18">Diseño pensado en cada detalle</text>
+  <ellipse cx="751" cy="633" fill="#000" fill-opacity=".4" rx="182" ry="27"/>
+  <path d="M703 160c0-18 15-33 33-33h31c18 0 33 15 33 33v38c0 11 5 21 13 29l22 21c15 14 23 34 23 55v253c0 36-29 65-65 65H672c-36 0-65-29-65-65V303c0-21 8-41 23-55l22-21c8-8 13-18 13-29v-38Z" fill="url(#glass)" stroke="#F2C893" stroke-opacity=".74" stroke-width="3"/>
+  <path d="M694 145h115v67H694z" fill="#271116" stroke="#E8C18C" stroke-width="3"/>
+  <path d="M675 352h190v172H675z" fill="url(#label)" stroke="#F8E7C5" stroke-width="3"/>
+  <path stroke="#693022" stroke-opacity=".65" d="M695 374h150M695 499h150"/>
+  <text x="770" y="409" fill="#7B3022" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">IDENTIDAD DE ORIGEN</text>
+  <text x="770" y="458" fill="#401C19" font-family="Georgia,serif" font-size="29" text-anchor="middle">ESENCIA</text>
+  <text x="770" y="483" fill="#7B3022" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" text-anchor="middle">DISEÑO DE BOTELLA</text>
+  <path stroke="#F5D9A5" stroke-opacity=".22" stroke-width="2" d="M634 312v254"/>
+</svg>

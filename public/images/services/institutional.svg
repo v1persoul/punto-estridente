@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="101" y1="58" x2="1094" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#46300A"/>
+      <stop offset="1" stop-color="#100C08"/>
+    </linearGradient>
+    <linearGradient id="poster" x1="281" y1="113" x2="791" y2="649" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7D647"/>
+      <stop offset="1" stop-color="#F08A24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(422 237 -274 488 735 388)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB51B" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#FFB51B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v750H0z"/>
+  <path d="M250 88h573v574H250z" fill="#08090E" fill-opacity=".38" transform="rotate(-3 250 88)"/>
+  <path d="M278 105h520v542H278z" fill="url(#poster)"/>
+  <path d="M314 146h143" stroke="#211A11" stroke-width="4"/>
+  <text x="314" y="194" fill="#211A11" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">PUBLICIDAD + COMUNICACIÓN</text>
+  <text x="310" y="294" fill="#211A11" font-family="Georgia,serif" font-size="63">Una idea</text>
+  <text x="310" y="364" fill="#211A11" font-family="Georgia,serif" font-size="63">en movimiento.</text>
+  <text x="314" y="412" fill="#49320E" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">CAMPAÑAS CON VOZ Y PROPÓSITO</text>
+  <path d="M314 463h326" stroke="#211A11" stroke-opacity=".38" stroke-width="2"/>
+  <path d="m352 534 175-84 54 111-177 87-52-114Z" fill="#D9422D"/>
+  <path d="m527 450 103-45 65 134-114 21-54-110Z" fill="#172C65"/>
+  <path d="m746 447 78-49 90 53-32 96-91 19-45-119Z" fill="#F4E3BF"/>
+  <path d="M827 398v-41m33 58 31-29m-36 71 50 7" stroke="#F4E3BF" stroke-linecap="round" stroke-width="8"/>
+  <path d="M314 603h128" stroke="#211A11" stroke-width="3"/>
+  <text x="897" y="232" fill="#FFF0C4" font-family="Arial,sans-serif" font-size="14" letter-spacing="4" transform="rotate(90 897 232)">ESTRATEGIA · MENSAJE · IMPACTO</text>
+  <circle cx="1020" cy="563" r="82" stroke="#F4C03C" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="1020" cy="563" r="58" stroke="#F4C03C" stroke-opacity=".35" stroke-width="2"/>
+</svg>
